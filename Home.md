@@ -22,4 +22,7 @@ To dive deeper into the internals of nic1 see the [Architecture](https://github.
 The [README.md](https://github.com/cypherpath/nic1) in the nic1 repository has detailed installation and usage information.
 
 ## Roadmap
-nic1 can currently parse a pcap file and generate an SDI inside SDI OS but it is far from complete. We have plans to more accurately generate SDI's including disk images, services, and additional file formats. To learn more about the future of nic1 see the [Roadmap](https://github.com/cypherpath/nic1/wiki/Roadmap). If you are interested in contributing to the development of nic1 please see the [CONTIBUTING.md](https://github.com/cypherpath/nic) in the repo.
+nic1 can currently parse a pcap file and generate an SDI inside SDI OS but it is far from complete. We have plans to more accurately generate SDI's including disk images, services, and additional file formats. To learn more about the future of nic1 see the [Roadmap](https://github.com/cypherpath/nic1/wiki/Roadmap). 
+
+## Contributing
+If you are interested in contributing to the development of nic1 please see the [CONTIBUTING.md](https://github.com/cypherpath/nic) in the repo.
