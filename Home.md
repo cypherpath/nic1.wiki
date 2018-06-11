@@ -1,4 +1,4 @@
-Welcome to the nic1 wiki!
+# Welcome to the nic1 Project
 
 # Links
 
